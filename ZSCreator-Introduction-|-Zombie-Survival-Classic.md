@@ -1,0 +1,1 @@
+### Welcome to the dedicated ZSCreator wiki on creating your Zombie Survival Classic maps!
