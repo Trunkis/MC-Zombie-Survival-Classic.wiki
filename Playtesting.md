@@ -2,6 +2,7 @@
 If you want to playtest your ZSC map. Please consider the following:
 
 **Is there at least one or more of the Player Spawn Element?**
+
 **Are all of the Border Elements included in the map?**
 
 These are what is required for ZSC to start properly.
