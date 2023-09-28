@@ -1,4 +1,4 @@
-# ZSCreator Tools
+# ZSCreator General Tools
 The Tools in ZSCreator should be easy to understand.
 
 ## Hotbar Pages
