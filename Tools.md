@@ -1,5 +1,5 @@
 # ZSCreator General Tools
-The Tools in ZSCreator should be easy to understand.
+The Tools in ZSCreator should be easy to understand. These general tools below can be used in any ZS related minigame.
 
 ## Hotbar Pages
 
