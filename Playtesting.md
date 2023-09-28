@@ -17,4 +17,4 @@ If this then pops up.
 
 ![Screenshot (611)](https://github.com/Trunkis/MC-Zombie-Survival-Classic/assets/121296120/1fd89cd1-24fc-4496-81df-241fba0ef04f)
 
-You are good to go on playtesting your very own ZSC map!
+**You are good to go on playtesting your very own ZSC map!**
