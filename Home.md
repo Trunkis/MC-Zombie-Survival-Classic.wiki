@@ -4,6 +4,10 @@ ZSCreator is an easy to use, all in one tool for creating ZS related maps for Mi
 
 ## The Process of Creating a Custom ZS Map
 
+###
+
 ### [How to Create](https://github.com/Trunkis/MC-Zombie-Survival-Classic/wiki/How-to-Create)
+
+### [Playtesting](https://github.com/Trunkis/MC-Zombie-Survival-Classic/wiki/Playtesting)
 
 
