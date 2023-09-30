@@ -27,3 +27,8 @@ Despite other `Elements` being able to have more than 1 existing. `Border Elemen
 
 There are 2 types of Borders. Positives (+) and Negatives (-) The positives must be at the most positive coordinates the map extends to. The negatives must go to the most negative coordinates of the map. It's safe to also fill in any Out of Bounds gaps that will let Shulkers basically hold the game hostage until killed.
 
+***
+
+_Once you have placed your `Elements` and feel like playtesting. Go to Playtesting._
+
+### [Playtesting](https://github.com/Trunkis/MC-Zombie-Survival-Classic/wiki/Playtesting)
