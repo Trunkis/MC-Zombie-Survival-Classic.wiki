@@ -27,6 +27,10 @@ Despite other `Elements` being able to have more than 1 existing. `Border Elemen
 
 There are 2 types of Borders. Positives (+) and Negatives (-) The positives must be at the most positive coordinates the map extends to. The negatives must go to the most negative coordinates of the map. It's safe to also fill in any Out of Bounds gaps that will let Shulkers basically hold the game hostage until killed.
 
+## Forced Map Changes (Upcoming)
+
+This will override any game configs like mobs for example if the toggle for Forced Map Changes is enabled in the ZSC Host Options. It will also have the ability to change which wave mobs spawn, effects and difficulty.
+
 ***
 
 _Once you have placed your `Elements` and feel like playtesting. Go to Playtesting._
