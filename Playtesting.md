@@ -9,7 +9,7 @@
 
 _If this pops up._
 
-![Screenshot (610)](https://github.com/Trunkis/MC-Zombie-Survival-Classic/assets/121296120/f5a30ad0-65f1-4cf1-a02c-09ccde2e0aaf)
+![Screenshot (781)](https://github.com/Trunkis/MC-Zombie-Survival-Classic/assets/121296120/63f22903-9a22-4b2a-b896-ce992665132c)
 
 **You have not met the requirements and need to place down the `Elements` listed if that happens.**
 
