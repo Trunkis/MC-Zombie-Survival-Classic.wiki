@@ -14,7 +14,7 @@ To use the menu. You can use `Menu` or the `Carrot on a Stick` to open up the me
 
 ![Screenshot (780)](https://github.com/Trunkis/MC-Zombie-Survival-Classic/assets/121296120/c487844a-e069-4845-9c7d-9ff83f66ec38)
 
-## Map Configurations (Upcoming)
+## Map/Client Configurations (Upcoming)
 
 This will override any game configs like mobs for example if the toggle for Forced Map Changes is enabled in the ZSC Host Options. It will also have the ability to change which wave mobs spawn, effects and difficulty.
 
