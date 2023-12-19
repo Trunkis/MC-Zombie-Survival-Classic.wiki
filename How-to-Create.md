@@ -6,7 +6,7 @@ The Tools in ZSCreator should be easy to understand. These general tools below c
 Each `Element` uses particles. `Elements` may have more than 1 particle going on, this is to the `Elements` with similar particles. An example is the `Creeper Spawn Element` There's both `Charged Creeper Spawn` and `Creeper Spawn` The `Creeper Spawn` just has the explosion particle. The `Charged Creeper Spawn` will also have the explosion particle, but there will be a lighting like particle alongside it.
 
 ## Element Viewer
-This is to help support the Element Particles with that you can view what element you are looking at that will reveal what exactly the element is which is in question, its name. This is useful especially for when a load like literally a dump truck loaded full of Elements are present in a map.
+This is to help support the `Element Particles` with that you can view what `Element` you are looking at that will reveal what exactly the `Element` is which is in question, its name. This is useful especially for when a load like literally a dump truck loaded full of `Elements` are present in a map.
 
 ## Menu
 
